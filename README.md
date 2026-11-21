@@ -3,7 +3,7 @@
 ## Instruções para execução do trabalho
 Rodar o notebook [02_analise_dataset.ipynb](/02_analise_dataset.ipynb) para gerar a pasta /dataset com imagens de ultrassom com lesões típicas de endometriose e a tabela [tabela_descritiva.csv](/tabela_descritiva.csv).
 
-Rodar o notebook [03_predicao.ipynb](/03_predicao.ipynb) para separar os dados da tabela_descritiva.csv entre treino, validação e teste, garantindo que não haja overlap de pacientes em diferentes seções para evitar viés.
+Rodar o notebook [03_predicao.ipynb](/05_separar_pacientes.ipynb) para separar os dados da tabela_descritiva.csv entre treino, validação e teste, garantindo que não haja overlap de pacientes em diferentes seções para evitar viés.
 
 
 ## Próximos passos:
