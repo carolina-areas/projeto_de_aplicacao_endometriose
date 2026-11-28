@@ -1,0 +1,757 @@
+caso,paciente,modalidade,tipo,parte
+P001TVUSA,P001,TVUS,cinza,validacao
+P001TVUSB,P001,TVUS,cinza,validacao
+P001TVUSC,P001,TVUS,cinza,validacao
+P001TVUSD,P001,TVUS,cinza,validacao
+P001TVUSE,P001,TVUS,cinza,validacao
+P001TVUSF,P001,TVUS,cinza,validacao
+P001TVUSG,P001,TVUS,cinza,validacao
+P002TVUSA,P002,TVUS,cinza,teste
+P002TVUSB,P002,TVUS,cinza,teste
+P003TVUSA,P003,TVUS,cinza,treino
+P003TVUSB,P003,TVUS,cinza,treino
+P004TVUSA,P004,TVUS,com tom,validacao
+P004TVUSB,P004,TVUS,com tom,validacao
+P004TVUSC,P004,TVUS,com tom,validacao
+P005TVUSA,P005,TVUS,com tom,treino
+P005TVUSB,P005,TVUS,com tom,treino
+P005TVUSC,P005,TVUS,com tom,treino
+P006TVUSA,P006,TVUS,cinza,treino
+P007TVUSA,P007,TVUS,cinza,treino
+P008TVUSA,P008,TVUS,cinza,treino
+P009TVUSA,P009,TVUS,cinza,treino
+P009TVUSB,P009,TVUS,cinza,treino
+P009TVUSC,P009,TVUS,cinza,treino
+P009TVUSD,P009,TVUS,cinza,treino
+P009TVUSE,P009,TVUS,cinza,treino
+P010TVUSA,P010,TVUS,cinza,treino
+P010TVUSB,P010,TVUS,cinza,treino
+P011TVUSA,P011,TVUS,cinza,treino
+P011TVUSB,P011,TVUS,cinza,treino
+P011TVUSC,P011,TVUS,com tom,treino
+P012TVUSA,P012,TVUS,cinza,treino
+P012TVUSB,P012,TVUS,cinza,treino
+P012TVUSC,P012,TVUS,cinza,treino
+P012TVUSD,P012,TVUS,cinza,treino
+P012TVUSE,P012,TVUS,cinza,treino
+P012TVUSF,P012,TVUS,cinza,treino
+P012TVUSG,P012,TVUS,cinza,treino
+P013TVUSA,P013,TVUS,com tom,validacao
+P013TVUSB,P013,TVUS,com tom,validacao
+P013TVUSC,P013,TVUS,com tom,validacao
+P013TVUSD,P013,TVUS,com tom,validacao
+P014TVUSA,P014,TVUS,cinza,validacao
+P014TVUSB,P014,TVUS,cinza,validacao
+P014TVUSC,P014,TVUS,cinza,validacao
+P014TVUSD,P014,TVUS,cinza,validacao
+P014TVUSE,P014,TVUS,cinza,validacao
+P015TVUSA,P015,TVUS,cinza,teste
+P015TVUSB,P015,TVUS,cinza,teste
+P015TVUSC,P015,TVUS,cinza,teste
+P015TVUSD,P015,TVUS,cinza,teste
+P016TVUSA,P016,TVUS,com tom,treino
+P016TVUSB,P016,TVUS,com tom,treino
+P017TVUSA,P017,TVUS,cinza,treino
+P017TVUSB,P017,TVUS,cinza,treino
+P017TVUSC,P017,TVUS,cinza,treino
+P017TVUSD,P017,TVUS,cinza,treino
+P017TVUSE,P017,TVUS,cinza,treino
+P018TVUSA,P018,TVUS,cinza,treino
+P018TVUSB,P018,TVUS,cinza,treino
+P018TVUSC,P018,TVUS,cinza,treino
+P018TVUSD,P018,TVUS,cinza,treino
+P018TVUSE,P018,TVUS,cinza,treino
+P018TVUSF,P018,TVUS,cinza,treino
+P018TVUSG,P018,TVUS,cinza,treino
+P018TVUSH,P018,TVUS,cinza,treino
+P019TVUSA,P019,TVUS,cinza,treino
+P020TVUSA,P020,TVUS,cinza,validacao
+P020TVUSB,P020,TVUS,cinza,validacao
+P020TVUSC,P020,TVUS,cinza,validacao
+P021TVUSA,P021,TVUS,cinza,teste
+P021TVUSB,P021,TVUS,cinza,teste
+P021TVUSC,P021,TVUS,cinza,teste
+P021TVUSD,P021,TVUS,cinza,teste
+P021TVUSE,P021,TVUS,cinza,teste
+P021TVUSF,P021,TVUS,cinza,teste
+P022TVUSA,P022,TVUS,cinza,teste
+P023TVUSA,P023,TVUS,cinza,treino
+P024TVUSA,P024,TVUS,cinza,treino
+P024TVUSB,P024,TVUS,cinza,treino
+P024TVUSC,P024,TVUS,cinza,treino
+P024TVUSD,P024,TVUS,cinza,treino
+P024TVUSE,P024,TVUS,cinza,treino
+P024TVUSF,P024,TVUS,cinza,treino
+P024TVUSG,P024,TVUS,cinza,treino
+P024TVUSH,P024,TVUS,cinza,treino
+P025TVUSA,P025,TVUS,cinza,treino
+P025TVUSB,P025,TVUS,cinza,treino
+P025TVUSC,P025,TVUS,cinza,treino
+P025TVUSD,P025,TVUS,cinza,treino
+P025TVUSE,P025,TVUS,cinza,treino
+P025TVUSF,P025,TVUS,cinza,treino
+P026TVUSA,P026,TVUS,cinza,treino
+P026TVUSB,P026,TVUS,cinza,treino
+P027TVUSA,P027,TVUS,cinza,treino
+P027TVUSB,P027,TVUS,cinza,treino
+P027TVUSC,P027,TVUS,cinza,treino
+P027TVUSD,P027,TVUS,cinza,treino
+P027TVUSE,P027,TVUS,cinza,treino
+P028TVUSA,P028,TVUS,cinza,treino
+P028TVUSB,P028,TVUS,cinza,treino
+P028TVUSC,P028,TVUS,cinza,treino
+P028TVUSD,P028,TVUS,cinza,treino
+P029TVUSA,P029,TVUS,cinza,treino
+P029TVUSB,P029,TVUS,cinza,treino
+P029TVUSC,P029,TVUS,cinza,treino
+P029TVUSD,P029,TVUS,cinza,treino
+P029TVUSE,P029,TVUS,cinza,treino
+P030TVUSA,P030,TVUS,cinza,treino
+P030TVUSB,P030,TVUS,cinza,treino
+P030TVUSC,P030,TVUS,cinza,treino
+P030TVUSD,P030,TVUS,cinza,treino
+P030TVUSE,P030,TVUS,cinza,treino
+P031TVUSA,P031,TVUS,cinza,validacao
+P031TVUSB,P031,TVUS,cinza,validacao
+P031TVUSC,P031,TVUS,cinza,validacao
+P031TVUSD,P031,TVUS,cinza,validacao
+P031TVUSE,P031,TVUS,cinza,validacao
+P032TVUSA,P032,TVUS,cinza,validacao
+P033TVUSA,P033,TVUS,com tom,treino
+P033TVUSB,P033,TVUS,com tom,treino
+P034TVUSA,P034,TVUS,cinza,treino
+P034TVUSB,P034,TVUS,cinza,treino
+P034TVUSC,P034,TVUS,cinza,treino
+P034TVUSD,P034,TVUS,cinza,treino
+P035TVUSA,P035,TVUS,cinza,treino
+P035TVUSB,P035,TVUS,cinza,treino
+P036TVUSA,P036,TVUS,cinza,treino
+P036TVUSB,P036,TVUS,cinza,treino
+P036TVUSC,P036,TVUS,cinza,treino
+P036TVUSD,P036,TVUS,cinza,treino
+P036TVUSE,P036,TVUS,cinza,treino
+P037TVUSA,P037,TVUS,cinza,treino
+P038TVUSA,P038,TVUS,cinza,teste
+P038TVUSB,P038,TVUS,cinza,teste
+P038TVUSC,P038,TVUS,cinza,teste
+P038TVUSD,P038,TVUS,cinza,teste
+P039TVUSA,P039,TVUS,cinza,treino
+P040TVUSA,P040,TVUS,cinza,treino
+P040TVUSB,P040,TVUS,cinza,treino
+P041TVUSA,P041,TVUS,com tom,treino
+P041TVUSB,P041,TVUS,com tom,treino
+P041TVUSC,P041,TVUS,com tom,treino
+P041TVUSD,P041,TVUS,com tom,treino
+P042TVUSA,P042,TVUS,cinza,treino
+P042TVUSB,P042,TVUS,cinza,treino
+P043TVUSA,P043,TVUS,com tom,treino
+P043TVUSB,P043,TVUS,com tom,treino
+P043TVUSC,P043,TVUS,com tom,treino
+P043TVUSD,P043,TVUS,com tom,treino
+P044TVUSA,P044,TVUS,cinza,treino
+P044TVUSB,P044,TVUS,cinza,treino
+P044TVUSC,P044,TVUS,cinza,treino
+P045TVUSA,P045,TVUS,cinza,treino
+P045TVUSB,P045,TVUS,cinza,treino
+P045TVUSC,P045,TVUS,cinza,treino
+P046TRUSA,P046,TRUS,com tom,validacao
+P046TRUSB,P046,TRUS,com tom,validacao
+P046TRUSC,P046,TRUS,com tom,validacao
+P046TRUSD,P046,TRUS,com tom,validacao
+P046TRUSE,P046,TRUS,com tom,validacao
+P047TVUSA,P047,TVUS,cinza,validacao
+P047TVUSB,P047,TVUS,cinza,validacao
+P048TVUSA,P048,TVUS,cinza,treino
+P048TVUSB,P048,TVUS,cinza,treino
+P048TVUSC,P048,TVUS,cinza,treino
+P049TVUSA,P049,TVUS,cinza,validacao
+P049TVUSB,P049,TVUS,cinza,validacao
+P049TVUSC,P049,TVUS,cinza,validacao
+P049TVUSD,P049,TVUS,cinza,validacao
+P050TVUSA,P050,TVUS,cinza,teste
+P050TVUSB,P050,TVUS,cinza,teste
+P051TVUSA,P051,TVUS,cinza,treino
+P051TVUSB,P051,TVUS,cinza,treino
+P052TVUSA,P052,TVUS,cinza,teste
+P052TVUSB,P052,TVUS,cinza,teste
+P052TVUSC,P052,TVUS,cinza,teste
+P052TVUSD,P052,TVUS,cinza,teste
+P054TVUSA,P054,TVUS,cinza,treino
+P054TVUSB,P054,TVUS,cinza,treino
+P055TVUSA,P055,TVUS,cinza,teste
+P055TVUSB,P055,TVUS,cinza,teste
+P055TVUSC,P055,TVUS,cinza,teste
+P055TVUSD,P055,TVUS,cinza,teste
+P055TVUSE,P055,TVUS,cinza,teste
+P056TVUSA,P056,TVUS,cinza,validacao
+P056TVUSB,P056,TVUS,cinza,validacao
+P056TVUSC,P056,TVUS,cinza,validacao
+P057TVUSA,P057,TVUS,com tom,teste
+P057TVUSB,P057,TVUS,com tom,teste
+P057TVUSC,P057,TVUS,com tom,teste
+P058TVUSA,P058,TVUS,cinza,treino
+P058TVUSB,P058,TVUS,cinza,treino
+P059TVUSA,P059,TVUS,com tom,validacao
+P059TVUSB,P059,TVUS,com tom,validacao
+P060TVUSA,P060,TVUS,cinza,teste
+P060TVUSB,P060,TVUS,cinza,teste
+P060TVUSC,P060,TVUS,cinza,teste
+P060TVUSD,P060,TVUS,cinza,teste
+P060TVUSE,P060,TVUS,cinza,teste
+P060TVUSF,P060,TVUS,cinza,teste
+P061TVUSA,P061,TVUS,com tom,teste
+P061TVUSB,P061,TVUS,com tom,teste
+P061TVUSC,P061,TVUS,com tom,teste
+P061TVUSD,P061,TVUS,com tom,teste
+P061TVUSE,P061,TVUS,com tom,teste
+P061TVUSF,P061,TVUS,com tom,teste
+P062TVUSA,P062,TVUS,cinza,treino
+P062TVUSB,P062,TVUS,cinza,treino
+P062TVUSC,P062,TVUS,cinza,treino
+P063TVUSA,P063,TVUS,cinza,treino
+P064TVUSA,P064,TVUS,cinza,treino
+P064TVUSB,P064,TVUS,cinza,treino
+P065TVUSA,P065,TVUS,com tom,treino
+P065TVUSB,P065,TVUS,com tom,treino
+P066TVUSA,P066,TVUS,com tom,teste
+P066TVUSB,P066,TVUS,com tom,teste
+P066TVUSC,P066,TVUS,com tom,teste
+P067TVUSA,P067,TVUS,com tom,treino
+P068TVUSA,P068,TVUS,cinza,treino
+P068TVUSB,P068,TVUS,cinza,treino
+P068TVUSC,P068,TVUS,cinza,treino
+P068TVUSD,P068,TVUS,cinza,treino
+P069TRUSA,P069,TRUS,com tom,treino
+P069TRUSB,P069,TRUS,com tom,treino
+P069TRUSC,P069,TRUS,com tom,treino
+P069TRUSD,P069,TRUS,com tom,treino
+P069TRUSE,P069,TRUS,com tom,treino
+P069TRUSF,P069,TRUS,com tom,treino
+P070TVUSA,P070,TVUS,cinza,validacao
+P071TVUSA,P071,TVUS,cinza,treino
+P071TVUSB,P071,TVUS,cinza,treino
+P072TVUSA,P072,TVUS,cinza,treino
+P072TVUSB,P072,TVUS,cinza,treino
+P072TVUSC,P072,TVUS,cinza,treino
+P072TVUSD,P072,TVUS,cinza,treino
+P073TVUSA,P073,TVUS,cinza,treino
+P073TVUSB,P073,TVUS,cinza,treino
+P073TVUSC,P073,TVUS,cinza,treino
+P074TVUSA,P074,TVUS,cinza,validacao
+P074TVUSB,P074,TVUS,cinza,validacao
+P074TVUSC,P074,TVUS,cinza,validacao
+P074TVUSD,P074,TVUS,cinza,validacao
+P075TVUSA,P075,TVUS,cinza,teste
+P075TVUSB,P075,TVUS,cinza,teste
+P075TVUSC,P075,TVUS,cinza,teste
+P075TVUSD,P075,TVUS,cinza,teste
+P075TVUSE,P075,TVUS,cinza,teste
+P075TVUSF,P075,TVUS,cinza,teste
+P075TVUSG,P075,TVUS,cinza,teste
+P076TVUSA,P076,TVUS,cinza,teste
+P076TVUSB,P076,TVUS,cinza,teste
+P076TVUSC,P076,TVUS,cinza,teste
+P076TVUSD,P076,TVUS,cinza,teste
+P077TVUSA,P077,TVUS,cinza,treino
+P077TVUSB,P077,TVUS,cinza,treino
+P077TVUSC,P077,TVUS,cinza,treino
+P078TVUSA,P078,TVUS,cinza,teste
+P078TVUSB,P078,TVUS,cinza,teste
+P078TVUSC,P078,TVUS,cinza,teste
+P079TVUSA,P079,TVUS,cinza,treino
+P079TVUSB,P079,TVUS,cinza,treino
+P079TVUSC,P079,TVUS,cinza,treino
+P079TVUSD,P079,TVUS,cinza,treino
+P079TVUSE,P079,TVUS,cinza,treino
+P079TVUSF,P079,TVUS,cinza,treino
+P079TVUSG,P079,TVUS,cinza,treino
+P079TVUSH,P079,TVUS,cinza,treino
+P079TVUSI,P079,TVUS,cinza,treino
+P079TVUSJ,P079,TVUS,cinza,treino
+P080TVUSA,P080,TVUS,cinza,treino
+P080TVUSB,P080,TVUS,cinza,treino
+P080TVUSC,P080,TVUS,cinza,treino
+P080TVUSD,P080,TVUS,cinza,treino
+P080TVUSE,P080,TVUS,cinza,treino
+P080TVUSF,P080,TVUS,cinza,treino
+P080TVUSG,P080,TVUS,cinza,treino
+P080TVUSH,P080,TVUS,cinza,treino
+P081TVUSA,P081,TVUS,cinza,validacao
+P081TVUSB,P081,TVUS,cinza,validacao
+P081TVUSC,P081,TVUS,cinza,validacao
+P081TVUSD,P081,TVUS,cinza,validacao
+P082TVUSA,P082,TVUS,cinza,treino
+P082TVUSB,P082,TVUS,cinza,treino
+P082TVUSD,P082,TVUS,cinza,treino
+P082TVUSE,P082,TVUS,cinza,treino
+P082TVUSG,P082,TVUS,cinza,treino
+P083TVUSA,P083,TVUS,com tom,treino
+P083TVUSB,P083,TVUS,com tom,treino
+P083TVUSC,P083,TVUS,com tom,treino
+P083TVUSD,P083,TVUS,com tom,treino
+P084TVUSA,P084,TVUS,cinza,treino
+P084TVUSB,P084,TVUS,cinza,treino
+P084TVUSC,P084,TVUS,cinza,treino
+P084TVUSD,P084,TVUS,cinza,treino
+P084TVUSE,P084,TVUS,cinza,treino
+P085TVUSA,P085,TVUS,cinza,treino
+P085TVUSB,P085,TVUS,cinza,treino
+P085TVUSC,P085,TVUS,cinza,treino
+P085TVUSD,P085,TVUS,cinza,treino
+P085TVUSE,P085,TVUS,cinza,treino
+P085TVUSF,P085,TVUS,cinza,treino
+P086TVUSA,P086,TVUS,com tom,validacao
+P087TVUSA,P087,TVUS,cinza,treino
+P087TVUSB,P087,TVUS,cinza,treino
+P087TVUSC,P087,TVUS,cinza,treino
+P088TVUSA,P088,TVUS,cinza,treino
+P088TVUSB,P088,TVUS,cinza,treino
+P088TVUSC,P088,TVUS,cinza,treino
+P089TVUSA,P089,TVUS,cinza,treino
+P090TVUSA,P090,TVUS,cinza,validacao
+P090TVUSB,P090,TVUS,cinza,validacao
+P090TVUSC,P090,TVUS,cinza,validacao
+P090TVUSD,P090,TVUS,cinza,validacao
+P090TVUSF,P090,TVUS,cinza,validacao
+P090TVUSG,P090,TVUS,cinza,validacao
+P090TVUSH,P090,TVUS,cinza,validacao
+P091TVUSA,P091,TVUS,cinza,teste
+P091TVUSB,P091,TVUS,cinza,teste
+P091TVUSC,P091,TVUS,cinza,teste
+P091TVUSD,P091,TVUS,cinza,teste
+P092TVUSA,P092,TVUS,cinza,teste
+P092TVUSB,P092,TVUS,cinza,teste
+P092TVUSC,P092,TVUS,cinza,teste
+P093TVUSA,P093,TVUS,cinza,treino
+P093TVUSB,P093,TVUS,cinza,treino
+P093TVUSC,P093,TVUS,cinza,treino
+P093TVUSD,P093,TVUS,cinza,treino
+P094TVUSA,P094,TVUS,cinza,treino
+P094TVUSB,P094,TVUS,cinza,treino
+P094TVUSC,P094,TVUS,cinza,treino
+P094TVUSD,P094,TVUS,cinza,treino
+P094TVUSE,P094,TVUS,cinza,treino
+P094TVUSF,P094,TVUS,cinza,treino
+P094TVUSG,P094,TVUS,cinza,treino
+P094TVUSI,P094,TVUS,cinza,treino
+P095TVUSA,P095,TVUS,cinza,treino
+P095TVUSB,P095,TVUS,cinza,treino
+P095TVUSC,P095,TVUS,cinza,treino
+P096TVUSA,P096,TVUS,cinza,validacao
+P096TVUSB,P096,TVUS,cinza,validacao
+P096TVUSC,P096,TVUS,cinza,validacao
+P096TVUSD,P096,TVUS,cinza,validacao
+P097TVUSA,P097,TVUS,com tom,treino
+P097TVUSB,P097,TVUS,com tom,treino
+P098TVUSA,P098,TVUS,cinza,treino
+P098TVUSB,P098,TVUS,cinza,treino
+P098TVUSC,P098,TVUS,cinza,treino
+P099TVUSA,P099,TVUS,cinza,treino
+P099TVUSB,P099,TVUS,cinza,treino
+P100TVUSA,P100,TVUS,cinza,validacao
+P100TVUSB,P100,TVUS,cinza,validacao
+P100TVUSD,P100,TVUS,cinza,validacao
+P100TVUSE,P100,TVUS,cinza,validacao
+P100TVUSG,P100,TVUS,cinza,validacao
+P101TVUSA,P101,TVUS,cinza,treino
+P101TVUSB,P101,TVUS,cinza,treino
+P101TVUSC,P101,TVUS,cinza,treino
+P101TVUSD,P101,TVUS,cinza,treino
+P101TVUSE,P101,TVUS,cinza,treino
+P102TVUSA,P102,TVUS,cinza,treino
+P102TVUSB,P102,TVUS,cinza,treino
+P102TVUSC,P102,TVUS,cinza,treino
+P103TVUSA,P103,TVUS,com tom,teste
+P104TVUSA,P104,TVUS,cinza,validacao
+P104TVUSB,P104,TVUS,cinza,validacao
+P104TVUSC,P104,TVUS,cinza,validacao
+P105TVUSA,P105,TVUS,cinza,treino
+P105TVUSB,P105,TVUS,cinza,treino
+P105TVUSC,P105,TVUS,cinza,treino
+P105TVUSD,P105,TVUS,cinza,treino
+P105TVUSE,P105,TVUS,cinza,treino
+P106TVUSA,P106,TVUS,com tom,teste
+P106TVUSB,P106,TVUS,com tom,teste
+P106TVUSC,P106,TVUS,com tom,teste
+P107TVUSA,P107,TVUS,cinza,teste
+P107TVUSB,P107,TVUS,cinza,teste
+P107TVUSC,P107,TVUS,cinza,teste
+P108TVUSA,P108,TVUS,cinza,treino
+P108TVUSB,P108,TVUS,cinza,treino
+P108TVUSC,P108,TVUS,cinza,treino
+P108TVUSD,P108,TVUS,cinza,treino
+P108TVUSE,P108,TVUS,cinza,treino
+P109TVUSA,P109,TVUS,com tom,validacao
+P109TVUSB,P109,TVUS,com tom,validacao
+P109TVUSC,P109,TVUS,com tom,validacao
+P109TVUSD,P109,TVUS,com tom,validacao
+P109TVUSE,P109,TVUS,com tom,validacao
+P109TVUSF,P109,TVUS,com tom,validacao
+P109TVUSG,P109,TVUS,com tom,validacao
+P110TVUSA,P110,TVUS,cinza,teste
+P110TVUSB,P110,TVUS,cinza,teste
+P110TVUSC,P110,TVUS,cinza,teste
+P110TVUSD,P110,TVUS,cinza,teste
+P110TVUSF,P110,TVUS,cinza,teste
+P111TVUSA,P111,TVUS,cinza,teste
+P111TVUSB,P111,TVUS,cinza,teste
+P111TVUSC,P111,TVUS,cinza,teste
+P111TVUSD,P111,TVUS,cinza,teste
+P111TVUSE,P111,TVUS,cinza,teste
+P112TVUSA,P112,TVUS,cinza,treino
+P112TVUSB,P112,TVUS,cinza,treino
+P112TVUSC,P112,TVUS,cinza,treino
+P113TVUSA,P113,TVUS,com tom,treino
+P113TVUSB,P113,TVUS,com tom,treino
+P113TVUSC,P113,TVUS,com tom,treino
+P113TVUSD,P113,TVUS,com tom,treino
+P114TVUSA,P114,TVUS,cinza,treino
+P114TVUSB,P114,TVUS,cinza,treino
+P114TVUSC,P114,TVUS,cinza,treino
+P115TVUSA,P115,TVUS,cinza,treino
+P115TVUSC,P115,TVUS,cinza,treino
+P115TVUSD,P115,TVUS,cinza,treino
+P116TVUSA,P116,TVUS,cinza,validacao
+P116TVUSB,P116,TVUS,cinza,validacao
+P116TVUSC,P116,TVUS,cinza,validacao
+P116TVUSD,P116,TVUS,cinza,validacao
+P116TVUSE,P116,TVUS,cinza,validacao
+P116TVUSF,P116,TVUS,cinza,validacao
+P116TVUSG,P116,TVUS,cinza,validacao
+P116TVUSH,P116,TVUS,cinza,validacao
+P116TVUSI,P116,TVUS,cinza,validacao
+P117TVUSA,P117,TVUS,cinza,treino
+P117TVUSB,P117,TVUS,cinza,treino
+P117TVUSC,P117,TVUS,cinza,treino
+P118TVUSA,P118,TVUS,com tom,treino
+P118TVUSB,P118,TVUS,com tom,treino
+P119TVUSA,P119,TVUS,cinza,treino
+P119TVUSB,P119,TVUS,cinza,treino
+P119TVUSC,P119,TVUS,cinza,treino
+P119TVUSD,P119,TVUS,cinza,treino
+P119TVUSE,P119,TVUS,cinza,treino
+P119TVUSF,P119,TVUS,cinza,treino
+P120TVUSA,P120,TVUS,cinza,teste
+P120TVUSF,P120,TVUS,cinza,teste
+P120TVUSG,P120,TVUS,cinza,teste
+P121TVUSA,P121,TVUS,cinza,treino
+P121TVUSB,P121,TVUS,cinza,treino
+P121TVUSC,P121,TVUS,cinza,treino
+P121TVUSD,P121,TVUS,cinza,treino
+P121TVUSE,P121,TVUS,cinza,treino
+P122TVUSA,P122,TVUS,cinza,treino
+P122TVUSB,P122,TVUS,cinza,treino
+P122TVUSC,P122,TVUS,cinza,treino
+P122TVUSD,P122,TVUS,cinza,treino
+P122TVUSE,P122,TVUS,cinza,treino
+P123TVUSA,P123,TVUS,cinza,validacao
+P124TVUSA,P124,TVUS,cinza,treino
+P124TVUSB,P124,TVUS,cinza,treino
+P125TVUSA,P125,TVUS,cinza,teste
+P125TVUSB,P125,TVUS,cinza,teste
+P125TVUSC,P125,TVUS,cinza,teste
+P126TVUSA,P126,TVUS,cinza,validacao
+P126TVUSB,P126,TVUS,cinza,validacao
+P126TVUSC,P126,TVUS,cinza,validacao
+P127TRUSA,P127,TRUS,cinza,teste
+P127TRUSB,P127,TRUS,cinza,teste
+P128TVUSA,P128,TVUS,cinza,treino
+P128TVUSB,P128,TVUS,cinza,treino
+P128TVUSC,P128,TVUS,cinza,treino
+P128TVUSD,P128,TVUS,cinza,treino
+P129TVUSA,P129,TVUS,cinza,treino
+P129TVUSB,P129,TVUS,cinza,treino
+P129TVUSC,P129,TVUS,cinza,treino
+P130TVUSA,P130,TVUS,cinza,treino
+P131TVUSA,P131,TVUS,cinza,treino
+P131TVUSB,P131,TVUS,cinza,treino
+P131TVUSC,P131,TVUS,cinza,treino
+P132TVUSA,P132,TVUS,cinza,treino
+P133TVUSA,P133,TVUS,cinza,treino
+P133TVUSC,P133,TVUS,cinza,treino
+P134TVUSA,P134,TVUS,cinza,teste
+P134TVUSB,P134,TVUS,cinza,teste
+P134TVUSC,P134,TVUS,cinza,teste
+P134TVUSD,P134,TVUS,cinza,teste
+P134TVUSE,P134,TVUS,cinza,teste
+P134TVUSF,P134,TVUS,cinza,teste
+P134TVUSG,P134,TVUS,cinza,teste
+P134TVUSH,P134,TVUS,cinza,teste
+P134TVUSI,P134,TVUS,cinza,teste
+P134TVUSJ,P134,TVUS,cinza,teste
+P134TVUSK,P134,TVUS,cinza,teste
+P135TVUSA,P135,TVUS,cinza,teste
+P135TVUSB,P135,TVUS,cinza,teste
+P136TRUSA,P136,TRUS,cinza,treino
+P136TRUSB,P136,TRUS,cinza,treino
+P136TRUSC,P136,TRUS,cinza,treino
+P136TRUSD,P136,TRUS,cinza,treino
+P136TRUSE,P136,TRUS,cinza,treino
+P137TVUSA,P137,TVUS,cinza,treino
+P137TVUSB,P137,TVUS,cinza,treino
+P137TVUSC,P137,TVUS,cinza,treino
+P137TVUSD,P137,TVUS,cinza,treino
+P137TVUSG,P137,TVUS,cinza,treino
+P137TVUSH,P137,TVUS,cinza,treino
+P137TVUSI,P137,TVUS,cinza,treino
+P137TVUSJ,P137,TVUS,cinza,treino
+P138TVUSA,P138,TVUS,cinza,treino
+P138TVUSB,P138,TVUS,cinza,treino
+P139TVUSA,P139,TVUS,com tom,treino
+P139TVUSB,P139,TVUS,com tom,treino
+P140TVUSA,P140,TVUS,cinza,teste
+P140TVUSB,P140,TVUS,cinza,teste
+P140TVUSC,P140,TVUS,cinza,teste
+P141TVUSA,P141,TVUS,cinza,treino
+P141TVUSB,P141,TVUS,cinza,treino
+P141TVUSC,P141,TVUS,cinza,treino
+P141TVUSD,P141,TVUS,cinza,treino
+P142TVUSA,P142,TVUS,com tom,treino
+P142TVUSB,P142,TVUS,com tom,treino
+P142TVUSC,P142,TVUS,com tom,treino
+P142TVUSD,P142,TVUS,com tom,treino
+P143TVUSA,P143,TVUS,cinza,treino
+P143TVUSB,P143,TVUS,cinza,treino
+P143TVUSC,P143,TVUS,cinza,treino
+P143TVUSE,P143,TVUS,cinza,treino
+P143TVUSF,P143,TVUS,cinza,treino
+P143TVUSG,P143,TVUS,cinza,treino
+P144TVUSA,P144,TVUS,cinza,treino
+P145TVUSA,P145,TVUS,cinza,treino
+P145TVUSB,P145,TVUS,cinza,treino
+P146TVUSA,P146,TVUS,cinza,validacao
+P146TVUSB,P146,TVUS,cinza,validacao
+P147TVUSA,P147,TVUS,cinza,treino
+P148TVUSA,P148,TVUS,cinza,treino
+P149TVUSA,P149,TVUS,com tom,treino
+P149TVUSB,P149,TVUS,com tom,treino
+P150TVUSA,P150,TVUS,cinza,validacao
+P151TVUSA,P151,TVUS,cinza,treino
+P151TVUSB,P151,TVUS,cinza,treino
+P152TVUSA,P152,TVUS,cinza,treino
+P152TVUSB,P152,TVUS,cinza,treino
+P152TVUSC,P152,TVUS,cinza,treino
+P152TVUSD,P152,TVUS,cinza,treino
+P152TVUSE,P152,TVUS,cinza,treino
+P152TVUSF,P152,TVUS,cinza,treino
+P152TVUSG,P152,TVUS,cinza,treino
+P152TVUSH,P152,TVUS,cinza,treino
+P152TVUSI,P152,TVUS,cinza,treino
+P153TVUSA,P153,TVUS,cinza,treino
+P153TVUSB,P153,TVUS,cinza,treino
+P153TVUSC,P153,TVUS,cinza,treino
+P153TVUSD,P153,TVUS,cinza,treino
+P154TVUSA,P154,TVUS,cinza,validacao
+P154TVUSB,P154,TVUS,cinza,validacao
+P155TVUSA,P155,TVUS,cinza,teste
+P155TVUSB,P155,TVUS,cinza,teste
+P155TVUSC,P155,TVUS,cinza,teste
+P155TVUSD,P155,TVUS,cinza,teste
+P155TVUSE,P155,TVUS,cinza,teste
+P156TVUSA,P156,TVUS,cinza,treino
+P156TVUSB,P156,TVUS,cinza,treino
+P156TVUSC,P156,TVUS,cinza,treino
+P157TVUSA,P157,TVUS,cinza,teste
+P157TVUSB,P157,TVUS,cinza,teste
+P157TVUSC,P157,TVUS,cinza,teste
+P158TVUSA,P158,TVUS,cinza,treino
+P158TVUSB,P158,TVUS,cinza,treino
+P158TVUSC,P158,TVUS,cinza,treino
+P159TVUSA,P159,TVUS,cinza,treino
+P159TVUSB,P159,TVUS,cinza,treino
+P159TVUSC,P159,TVUS,cinza,treino
+P159TVUSD,P159,TVUS,cinza,treino
+P160TVUSA,P160,TVUS,cinza,validacao
+P160TVUSB,P160,TVUS,cinza,validacao
+P161TVUSA,P161,TVUS,cinza,treino
+P161TVUSB,P161,TVUS,cinza,treino
+P161TVUSC,P161,TVUS,cinza,treino
+P162TVUSA,P162,TVUS,cinza,validacao
+P162TVUSB,P162,TVUS,cinza,validacao
+P162TVUSC,P162,TVUS,cinza,validacao
+P163TVUSA,P163,TVUS,cinza,teste
+P163TVUSB,P163,TVUS,cinza,teste
+P163TVUSC,P163,TVUS,cinza,teste
+P164TVUSA,P164,TVUS,cinza,validacao
+P164TVUSB,P164,TVUS,cinza,validacao
+P164TVUSC,P164,TVUS,cinza,validacao
+P165TVUSA,P165,TVUS,cinza,treino
+P165TVUSB,P165,TVUS,cinza,treino
+P165TVUSC,P165,TVUS,cinza,treino
+P165TVUSD,P165,TVUS,cinza,treino
+P166TVUSA,P166,TVUS,cinza,teste
+P166TVUSB,P166,TVUS,cinza,teste
+P166TVUSC,P166,TVUS,cinza,teste
+P166TVUSD,P166,TVUS,cinza,teste
+P166TVUSE,P166,TVUS,cinza,teste
+P166TVUSF,P166,TVUS,cinza,teste
+P167TVUSA,P167,TVUS,cinza,treino
+P167TVUSB,P167,TVUS,cinza,treino
+P168TVUSA,P168,TVUS,cinza,treino
+P168TVUSB,P168,TVUS,cinza,treino
+P169TVUSA,P169,TVUS,cinza,treino
+P169TVUSB,P169,TVUS,cinza,treino
+P170TVUSA,P170,TVUS,cinza,treino
+P170TVUSB,P170,TVUS,cinza,treino
+P170TVUSC,P170,TVUS,cinza,treino
+P171TVUSA,P171,TVUS,cinza,validacao
+P172TVUSA,P172,TVUS,cinza,teste
+P172TVUSB,P172,TVUS,cinza,teste
+P172TVUSD,P172,TVUS,cinza,teste
+P172TVUSE,P172,TVUS,cinza,teste
+P173TVUSA,P173,TVUS,cinza,validacao
+P173TVUSB,P173,TVUS,cinza,validacao
+P173TVUSC,P173,TVUS,cinza,validacao
+P173TVUSD,P173,TVUS,cinza,validacao
+P173TVUSE,P173,TVUS,cinza,validacao
+P173TVUSF,P173,TVUS,cinza,validacao
+P174TVUSA,P174,TVUS,cinza,validacao
+P175TVUSA,P175,TVUS,cinza,teste
+P175TVUSB,P175,TVUS,cinza,teste
+P175TVUSC,P175,TVUS,cinza,teste
+P176TVUSA,P176,TVUS,cinza,validacao
+P176TVUSB,P176,TVUS,cinza,validacao
+P176TVUSC,P176,TVUS,cinza,validacao
+P176TVUSD,P176,TVUS,cinza,validacao
+P177TVUSA,P177,TVUS,cinza,validacao
+P177TVUSB,P177,TVUS,cinza,validacao
+P177TVUSC,P177,TVUS,cinza,validacao
+P177TVUSD,P177,TVUS,cinza,validacao
+P177TVUSE,P177,TVUS,cinza,validacao
+P177TVUSF,P177,TVUS,cinza,validacao
+P177TVUSG,P177,TVUS,cinza,validacao
+P177TVUSH,P177,TVUS,cinza,validacao
+P178TVUSA,P178,TVUS,cinza,validacao
+P178TVUSB,P178,TVUS,cinza,validacao
+P178TVUSC,P178,TVUS,cinza,validacao
+P178TVUSD,P178,TVUS,cinza,validacao
+P179TVUSA,P179,TVUS,cinza,treino
+P179TVUSB,P179,TVUS,cinza,treino
+P179TVUSC,P179,TVUS,cinza,treino
+P180TVUSA,P180,TVUS,cinza,teste
+P180TVUSB,P180,TVUS,cinza,teste
+P180TVUSC,P180,TVUS,cinza,teste
+P181TVUSA,P181,TVUS,cinza,treino
+P181TVUSB,P181,TVUS,cinza,treino
+P182TVUSA,P182,TVUS,cinza,treino
+P182TVUSB,P182,TVUS,cinza,treino
+P182TVUSC,P182,TVUS,cinza,treino
+P182TVUSD,P182,TVUS,cinza,treino
+P182TVUSE,P182,TVUS,cinza,treino
+P182TVUSF,P182,TVUS,cinza,treino
+P183TVUSA,P183,TVUS,cinza,validacao
+P183TVUSB,P183,TVUS,cinza,validacao
+P183TVUSC,P183,TVUS,cinza,validacao
+P183TVUSD,P183,TVUS,cinza,validacao
+P183TVUSE,P183,TVUS,cinza,validacao
+P183TVUSF,P183,TVUS,cinza,validacao
+P184TVUSA,P184,TVUS,cinza,validacao
+P184TVUSB,P184,TVUS,cinza,validacao
+P185TVUSA,P185,TVUS,cinza,teste
+P185TVUSB,P185,TVUS,cinza,teste
+P185TVUSC,P185,TVUS,cinza,teste
+P185TVUSD,P185,TVUS,cinza,teste
+P185TVUSE,P185,TVUS,cinza,teste
+P185TVUSF,P185,TVUS,cinza,teste
+P185TVUSG,P185,TVUS,cinza,teste
+P185TVUSH,P185,TVUS,cinza,teste
+P185TVUSI,P185,TVUS,cinza,teste
+P186TVUSA,P186,TVUS,cinza,treino
+P186TVUSB,P186,TVUS,cinza,treino
+P186TVUSC,P186,TVUS,cinza,treino
+P186TVUSD,P186,TVUS,cinza,treino
+P187TVUSA,P187,TVUS,cinza,validacao
+P187TVUSB,P187,TVUS,cinza,validacao
+P187TVUSC,P187,TVUS,cinza,validacao
+P188TVUSA,P188,TVUS,cinza,treino
+P188TVUSB,P188,TVUS,cinza,treino
+P189TVUSA,P189,TVUS,cinza,treino
+P189TVUSB,P189,TVUS,cinza,treino
+P190TVUSA,P190,TVUS,cinza,treino
+P190TVUSB,P190,TVUS,cinza,treino
+P191TVUSA,P191,TVUS,cinza,treino
+P191TVUSB,P191,TVUS,cinza,treino
+P192TVUSD,P192,TVUS,cinza,treino
+P193TVUSA,P193,TVUS,cinza,teste
+P193TVUSB,P193,TVUS,cinza,teste
+P193TVUSC,P193,TVUS,cinza,teste
+P193TVUSD,P193,TVUS,cinza,teste
+P193TVUSE,P193,TVUS,cinza,teste
+P193TVUSF,P193,TVUS,cinza,teste
+P193TVUSG,P193,TVUS,cinza,teste
+P194TVUSA,P194,TVUS,cinza,teste
+P194TVUSB,P194,TVUS,cinza,teste
+P194TVUSC,P194,TVUS,cinza,teste
+P194TVUSD,P194,TVUS,cinza,teste
+P194TVUSE,P194,TVUS,cinza,teste
+P194TVUSF,P194,TVUS,cinza,teste
+P194TVUSG,P194,TVUS,cinza,teste
+P195TVUSA,P195,TVUS,cinza,teste
+P195TVUSB,P195,TVUS,cinza,teste
+P196TVUSB,P196,TVUS,cinza,validacao
+P196TVUSC,P196,TVUS,cinza,validacao
+P196TVUSD,P196,TVUS,cinza,validacao
+P197TVUSA,P197,TVUS,cinza,teste
+P197TVUSB,P197,TVUS,cinza,teste
+P198TVUSA,P198,TVUS,cinza,treino
+P198TVUSB,P198,TVUS,cinza,treino
+P198TVUSC,P198,TVUS,cinza,treino
+P198TVUSD,P198,TVUS,cinza,treino
+P199TVUSA,P199,TVUS,cinza,treino
+P199TVUSB,P199,TVUS,cinza,treino
+P199TVUSC,P199,TVUS,cinza,treino
+P199TVUSD,P199,TVUS,cinza,treino
+P199TVUSE,P199,TVUS,cinza,treino
+P200TVUSA,P200,TVUS,cinza,validacao
+P200TVUSB,P200,TVUS,cinza,validacao
+P200TVUSC,P200,TVUS,cinza,validacao
+P201TVUSA,P201,TVUS,cinza,treino
+P201TVUSB,P201,TVUS,cinza,treino
+P201TVUSC,P201,TVUS,cinza,treino
+P202TVUSA,P202,TVUS,cinza,treino
+P202TVUSB,P202,TVUS,cinza,treino
+P202TVUSC,P202,TVUS,cinza,treino
+P202TVUSD,P202,TVUS,cinza,treino
+P203TVUSA,P203,TVUS,cinza,treino
+P203TVUSB,P203,TVUS,cinza,treino
+P204TVUSA,P204,TVUS,cinza,treino
+P204TVUSB,P204,TVUS,cinza,treino
+P205TVUSA,P205,TVUS,cinza,teste
+P205TVUSB,P205,TVUS,cinza,teste
+P205TVUSC,P205,TVUS,cinza,teste
+P205TVUSD,P205,TVUS,cinza,teste
+P206TVUSA,P206,TVUS,cinza,treino
+P206TVUSB,P206,TVUS,cinza,treino
+P207TVUSA,P207,TVUS,cinza,treino
+P207TVUSB,P207,TVUS,cinza,treino
+P207TVUSC,P207,TVUS,cinza,treino
+P207TVUSD,P207,TVUS,cinza,treino
+P208TVUSA,P208,TVUS,cinza,teste
+P208TVUSB,P208,TVUS,cinza,teste
+P208TVUSC,P208,TVUS,cinza,teste
+P209TVUSA,P209,TVUS,cinza,validacao
+P209TVUSB,P209,TVUS,cinza,validacao
+P210TVUSA,P210,TVUS,cinza,teste
+P210TVUSB,P210,TVUS,cinza,teste
+P211TVUSA,P211,TVUS,cinza,treino
+P212TVUSA,P212,TVUS,cinza,treino
+P212TVUSB,P212,TVUS,cinza,treino
+P212TVUSC,P212,TVUS,cinza,treino
+P212TVUSD,P212,TVUS,cinza,treino
+P212TVUSE,P212,TVUS,cinza,treino
+P212TVUSF,P212,TVUS,cinza,treino
+P212TVUSG,P212,TVUS,cinza,treino
+P212TVUSH,P212,TVUS,cinza,treino
+P212TVUSI,P212,TVUS,cinza,treino
+P213TVUSA,P213,TVUS,cinza,validacao
+P214TVUSA,P214,TVUS,cinza,treino
+P215TVUSA,P215,TVUS,cinza,teste
+P215TVUSB,P215,TVUS,cinza,teste
+P215TVUSC,P215,TVUS,cinza,teste
+P215TVUSD,P215,TVUS,cinza,teste
+P216TVUSA,P216,TVUS,cinza,treino
+P216TVUSB,P216,TVUS,cinza,treino
+P217TVUSA,P217,TVUS,cinza,treino
+P217TVUSB,P217,TVUS,cinza,treino
+P217TVUSC,P217,TVUS,cinza,treino
+P218TVUSA,P218,TVUS,cinza,validacao
