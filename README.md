@@ -16,3 +16,4 @@ Uma boa escolha parece:
     - MedSAM. 
 4. Uso de técnicas auxiliares interessantes são Local Phase Enhancement e Grad-CAM.
 5. Estudo sobre early stopping para poupar recursos
+6. Avaliação por DSC e JACCARD

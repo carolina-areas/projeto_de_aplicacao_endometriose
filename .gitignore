@@ -1,3 +1,6 @@
 .venv
 dataset
 tabela_descritiva.csv
+imagens*
+gabaritos*
+*.pt
