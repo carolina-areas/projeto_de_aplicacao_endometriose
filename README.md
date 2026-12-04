@@ -169,7 +169,7 @@ Os treinos vêm **desligados**: o notebook refaz o pré-processamento e monta ta
 | `TREINAR_NNUNET` | nnU-Net, 5 folds | cerca de 1,1 h |
 | `TREINAR_UNET_CV` | U-Net, 5 folds | cerca de 1 h |
 
-**No Google Colab:** clique em "Open in Colab" e, na primeira célula de código da seção 1 (dependências), descomente o bloco que começa em `REPO_URL`, para trazer os resultados salvos.
+**No Google Colab:** clique em "Open in Colab" e execute tudo. A primeira célula da seção 1 clona o repositório para trazer os resultados salvos.
 
 **Localmente:**
 
